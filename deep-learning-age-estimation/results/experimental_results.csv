@@ -1,0 +1,9 @@
+experiment,metric,value,original_notebook,original_cell_zero_based,qualification
+CNN regression,MAE (years),10.21,Attempt1,10,Historical test output
+CNN classification,Accuracy (%),65.85,Attempt1,19,Historical test output
+CNN with batch normalisation,Accuracy (%),63.19,Attempt1,30,Historical test output
+Balanced CNN,Accuracy (%),53.85,RealAttempt3,20,Historical test output
+Biased CNN,Accuracy (%),50.58,RealAttempt3,29,Historical test output
+Biased model full dataset,Accuracy (%),66.29,RealAttempt3,42,Full dataset; possible training overlap
+Kernel model full dataset,Accuracy (%),60.98,RealAttempt3,52,Reuses full-dataset loader
+Kernel model later experiment,Accuracy (%),61.67,RealAttempt3,60,Historical test output; split not independently verified
